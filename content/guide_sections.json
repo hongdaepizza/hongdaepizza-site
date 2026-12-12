@@ -119,6 +119,20 @@
           "gamberi-crema",
           "directions"
         ]
+      },
+      "lunch-brunch": {
+        "headings": [
+          "Lunch hours",
+          "Coming for brunch",
+          "What to order for lunch",
+          "Booking a lunch table",
+          "Getting there"
+        ],
+        "related": [
+          "cheese-pizza",
+          "gamberi-crema",
+          "directions"
+        ]
       }
     },
     "ja": {
@@ -234,6 +248,20 @@
           "gamberi-crema",
           "directions"
         ]
+      },
+      "lunch-brunch": {
+        "headings": [
+          "ランチは何時から",
+          "ブランチにも",
+          "ランチのメニュー選び",
+          "ランチの予約",
+          "アクセス"
+        ],
+        "related": [
+          "cheese-pizza",
+          "gamberi-crema",
+          "directions"
+        ]
       }
     },
     "zh-Hans": {
@@ -343,6 +371,20 @@
           "看看真实用餐空间",
           "平安夜与圣诞节当天",
           "车站步行路线"
+        ],
+        "related": [
+          "cheese-pizza",
+          "gamberi-crema",
+          "directions"
+        ]
+      },
+      "lunch-brunch": {
+        "headings": [
+          "午餐几点开始",
+          "早午餐也可以",
+          "午餐怎么点",
+          "午餐预约",
+          "怎么到店"
         ],
         "related": [
           "cheese-pizza",

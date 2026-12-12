@@ -1,5 +1,5 @@
 {
-  "reviewed_on": "2026-11-26",
+  "reviewed_on": "2026-12-12",
   "source_sha256": {
     "blue-ribbon-2027": "f975eeaeac083f545b354f0888b2dc695092a03a9054f25e55fc09a44b980b95",
     "cheese-pizza": "11da6e4db522a311d1fa377853128bec16d28959f93b03f8bc37dc8ce6ac7eed",
@@ -9,7 +9,8 @@
     "pizza-pasta-for-two": "f5452fc032b444cd7c32e03a538c559f928c31d110e73d0fd2d091aa88c45c21",
     "reservation": "2cb43e31ed313d0aa7cb50bd46db95586234d88d37286bc70f18c841df4409b9",
     "vesuvio-oven": "18ccdded8c5cf9ff845949a32b036dd0a78df031e3d3b179f6f6036d934fac53",
-    "christmas-date": "dbef99653882a2c3477b9d3dd6c80e42c86d17033871c583f7cac989e8990f6b"
+    "christmas-date": "dbef99653882a2c3477b9d3dd6c80e42c86d17033871c583f7cac989e8990f6b",
+    "lunch-brunch": "f654aeb49a38d90dbf002fd36099553b73c0249d7e023d7133a3f2139e8619b4"
   },
   "languages": [
     "en",

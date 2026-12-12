@@ -5,7 +5,7 @@ const fs=require('node:fs');
 const path=require('node:path');
 const vm=require('node:vm');
 const source=fs.readFileSync(path.join(__dirname,'../analytics.js'),'utf8');
-function mount({host='www.hongdaepizza.com',lang='ko',choice='',hash=''}={}) {
+function mount({host='www.hongdaepizza.com',lang='ko',choice='',hash='',storage:shared}={}) {
   class Element {
     constructor(tag){this.tagName=tag;this.children=[];this.attrs={};this.dataset={};this.handlers={};this.className='';this.id='';}
     append(...children){for(const el of children){el.parent=this;this.children.push(el);}}
@@ -19,7 +19,7 @@ function mount({host='www.hongdaepizza.com',lang='ko',choice='',hash=''}={}) {
     closest(selector){for(let el=this;el;el=el.parent)if(el.tagName===selector)return el;return null;}
   }
   const head=new Element('head'),body=new Element('body'),footer=new Element('footer');body.append(footer);
-  const handlers={};const storage=new Map(choice?[['hdpizza.analytics.v1',choice]]:[]);
+  const handlers={};const storage=shared||new Map(choice?[['hdpizza.analytics.v1',choice]]:[]);
   const document={head,body,title:'Test page',referrer:'https://search.naver.com/search.naver?private=query',documentElement:{lang},cookie:'',createElement:tag=>new Element(tag),querySelector:()=>footer,addEventListener:(name,fn)=>handlers[name]=fn};
   const location={hostname:host,origin:'https://'+host,pathname:'/',hash,reload(){this.reloaded=true;}};
   const window={};
@@ -35,7 +35,7 @@ function mount({host='www.hongdaepizza.com',lang='ko',choice='',hash=''}={}) {
     const span=new Element('span');container.append(a);a.append(span);handlers.click({target:span});
     return commands().filter(x=>x[0]==='event'&&x[1]==='naver_outbound_click').at(-1);
   }
-  return {window,panel,button,commands,configs,scripts,clickLink,location};
+  return {window,panel,button,commands,configs,scripts,clickLink,location,storage};
 }
 for(const host of ['hongdaepizza.com','www.hongdaepizza.com'])for(const lang of ['ko','en','ja','zh-Hans']) {
   test(`${host}/${lang}: allow creates one configured pageview and preserves language`,()=>{
@@ -77,4 +77,12 @@ test('refusing after consent disables measurement and reloads; clicks then stop'
   const m=mount({choice:'granted'});m.button('denied').handlers.click();
   assert.equal(m.window['ga-disable-G-J4QK7VPJE4'],true);assert.equal(m.location.reloaded,true);
   assert.equal(m.clickLink('section',{className:'hero'}),undefined);
+});
+test('closing the notice keeps it closed on the next page without starting analytics',()=>{
+  const first=mount();assert.equal(first.panel.hidden,false);
+  first.panel.children.at(-1).handlers.click();assert.equal(first.panel.hidden,true);
+  const next=mount({storage:first.storage});
+  assert.equal(next.panel.hidden,true);assert.equal(next.scripts().length,0);assert.equal(next.configs().length,0);
+  const old=new Map([['hdpizza.analytics.closed',String(Date.now()-31*864e5)]]);
+  assert.equal(mount({storage:old}).panel.hidden,false);
 });

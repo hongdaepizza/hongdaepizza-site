@@ -1,6 +1,6 @@
 (() => {
   'use strict';
-  const ID = 'G-J4QK7VPJE4', KEY = 'hdpizza.analytics.v1';
+  const ID = 'G-J4QK7VPJE4', KEY = 'hdpizza.analytics.v1', CLOSED_KEY = 'hdpizza.analytics.closed', CLOSED_DAYS = 30;
   const lang = document.documentElement.lang || 'ko';
   const texts = {
     ko: ['방문 분석 안내','Google Analytics로 방문 경로와 페이지 이용, 네이버·전화 버튼 클릭을 분석합니다. 동의한 경우에만 분석 쿠키와 기기·브라우저 정보를 사용하며 이름·전화번호 입력값은 수집하지 않습니다. 거부해도 사이트를 이용할 수 있고 아래에서 언제든 변경할 수 있습니다. 운영: 홍대화덕피자 · 문의: 0507-1349-2285.','분석 허용','거부','개인정보·분석 설정','닫기','Google의 데이터 이용 안내','동의하면 Google Analytics로 방문 경로와 버튼 클릭을 분석합니다. 거부해도 사이트를 이용할 수 있습니다.','자세히'],
@@ -10,6 +10,8 @@
   };
   const t = texts[lang] || texts.ko;
   let choice = ''; try { choice = localStorage.getItem(KEY) || ''; } catch (_) {}
+  // Closing without choosing hides the notice on every page for a while; analytics stays off.
+  let closedRecently = false; try { const at = Number(localStorage.getItem(CLOSED_KEY) || 0); closedRecently = at > 0 && Date.now() - at < CLOSED_DAYS * 864e5; } catch (_) {}
   let started = false;
   const qa = location.hash === '#analytics-test';
   window.dataLayer = window.dataLayer || [];
@@ -45,9 +47,9 @@
       else if(started){window['ga-disable-'+ID]=true;gtag('consent','update',{analytics_storage:'denied'});for(const item of document.cookie.split(';')){const name=item.split('=')[0].trim();if(name.startsWith('_ga'))for(const domain of ['', ';domain='+location.hostname,';domain=.'+location.hostname])document.cookie=name+'=;Max-Age=0;path=/'+domain;}location.reload();}
     });panel.append(button);
   }
-  const close=document.createElement('button');close.type='button';close.textContent=t[5];close.addEventListener('click',()=>{panel.hidden=true;settings.focus({preventScroll:true});});panel.append(close);
+  const close=document.createElement('button');close.type='button';close.textContent=t[5];close.addEventListener('click',()=>{panel.hidden=true;try{localStorage.setItem(CLOSED_KEY,String(Date.now()));}catch(_){}settings.focus({preventScroll:true});});panel.append(close);
   const settings=document.createElement('button');settings.type='button';settings.className='analytics-settings';settings.textContent=t[4];settings.addEventListener('click',()=>{panel.hidden=false;panel.querySelector('button').focus();});
-  (document.querySelector('footer .wrap')||document.querySelector('footer')||document.body).append(settings);document.body.append(panel);panel.hidden=!!choice;
+  (document.querySelector('footer .wrap')||document.querySelector('footer')||document.body).append(settings);document.body.append(panel);panel.hidden=!!choice||closedRecently;
   document.addEventListener('click',event=>{
     if(choice!=='granted'||!started)return;
     const a=event.target.closest('a');if(!a)return;
