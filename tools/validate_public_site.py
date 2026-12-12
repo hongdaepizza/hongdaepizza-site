@@ -3,7 +3,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit,unquote,urljoin
 import re,xml.etree.ElementTree as ET
-ROOT=Path(__file__).resolve().parents[1];DIST=ROOT/'dist';ORIGIN='https://hongdaepizza.com';TEL='tel:+82-507-1349-2285'
+ROOT=Path(__file__).resolve().parents[1];DIST=ROOT/'dist';ORIGIN='https://hongdaepizza.com';TEL='tel:+82-2-333-2282'
 class Page(HTMLParser):
  def __init__(self):super().__init__();self.links=[];self.canonical=[];self.alternates={};self.h1=0;self.ids=set();self.lang=None;self.money=[]
  def handle_starttag(self,tag,attrs):

@@ -181,7 +181,7 @@ def build(root=ROOT):
     page = page.replace('<!-- STORY_ITEMS -->', ''.join(card(p) for p in posts[:3]))
     page = page.replace('<!-- POSTS_JSON -->', post_json(posts))
     restaurant = {'@context': 'https://schema.org', '@type': 'Restaurant',
-        '@id': ORIGIN + '/#restaurant', 'name': '홍대화덕피자', 'url': ORIGIN + '/', 'telephone': '0507-1349-2285',
+        '@id': ORIGIN + '/#restaurant', 'name': '홍대화덕피자', 'url': ORIGIN + '/', 'telephone': '02-333-2282',
         'servesCuisine': ['화덕피자', '파스타'],
         'address': {'@type': 'PostalAddress', 'streetAddress': '독막로7길 5, 1층',
                     'addressLocality': '마포구', 'addressRegion': '서울', 'addressCountry': 'KR'},
