@@ -122,16 +122,15 @@
       },
       "lunch-brunch": {
         "headings": [
-          "Lunch hours",
-          "Coming for brunch",
-          "What to order for lunch",
-          "Booking a lunch table",
-          "Getting there"
+          "Lunch hours and break time",
+          "Lunch pasta for office workers",
+          "Brunch near Hapjeong: salad and pasta",
+          "Booking lunch on Naver"
         ],
         "related": [
-          "cheese-pizza",
           "gamberi-crema",
-          "directions"
+          "directions",
+          "reservation"
         ]
       }
     },
@@ -251,16 +250,15 @@
       },
       "lunch-brunch": {
         "headings": [
-          "ランチは何時から",
-          "ブランチにも",
-          "ランチのメニュー選び",
-          "ランチの予約",
-          "アクセス"
+          "ランチの営業時間とブレイクタイム",
+          "会社員のランチにおすすめのパスタ",
+          "合井のブランチにもサラダとパスタ",
+          "ランチはNaverで予約"
         ],
         "related": [
-          "cheese-pizza",
           "gamberi-crema",
-          "directions"
+          "directions",
+          "reservation"
         ]
       }
     },
@@ -380,16 +378,15 @@
       },
       "lunch-brunch": {
         "headings": [
-          "午餐几点开始",
-          "早午餐也可以",
-          "午餐怎么点",
-          "午餐预约",
-          "怎么到店"
+          "午餐营业时间与休息时间",
+          "上班族午餐推荐意面",
+          "合井早午餐推荐沙拉与意面",
+          "午餐可在Naver预约"
         ],
         "related": [
-          "cheese-pizza",
           "gamberi-crema",
-          "directions"
+          "directions",
+          "reservation"
         ]
       }
     }
