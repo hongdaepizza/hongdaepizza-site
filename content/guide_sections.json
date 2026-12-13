@@ -132,6 +132,19 @@
           "directions",
           "reservation"
         ]
+      },
+      "solo-dining": {
+        "headings": [
+          "Dining alone in Hongdae: order a whole pizza for one",
+          "Half-and-half: a pizza recommendation for solo diners",
+          "Pasta for dining alone near Hapjeong",
+          "No reservation needed when you dine alone"
+        ],
+        "related": [
+          "cheese-pizza",
+          "gamberi-crema",
+          "reservation"
+        ]
       }
     },
     "ja": {
@@ -260,6 +273,19 @@
           "directions",
           "reservation"
         ]
+      },
+      "solo-dining": {
+        "headings": [
+          "弘大でひとりごはん、ピザも1人1枚で注文できます",
+          "ひとりピザにおすすめのハーフ＆ハーフ",
+          "合井のひとりごはんにはパスタもおすすめ",
+          "おひとりなら予約なしで大丈夫です"
+        ],
+        "related": [
+          "cheese-pizza",
+          "gamberi-crema",
+          "reservation"
+        ]
       }
     },
     "zh-Hans": {
@@ -386,6 +412,19 @@
         "related": [
           "gamberi-crema",
           "directions",
+          "reservation"
+        ]
+      },
+      "solo-dining": {
+        "headings": [
+          "弘大一人食，披萨也能一人点一整张",
+          "一人食披萨推荐点半半",
+          "合井一人食也推荐意面",
+          "一个人来不用预约"
+        ],
+        "related": [
+          "cheese-pizza",
+          "gamberi-crema",
           "reservation"
         ]
       }
