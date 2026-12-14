@@ -145,6 +145,18 @@
           "gamberi-crema",
           "reservation"
         ]
+      },
+      "group-dining": {
+        "headings": [
+          "Small gatherings in Hapjeong: book for up to six on Naver",
+          "How to order for a team lunch in Hongdae",
+          "Why Hongdae Hwaduk Pizza suits small gatherings"
+        ],
+        "related": [
+          "reservation",
+          "cheese-pizza",
+          "blue-ribbon-2027"
+        ]
       }
     },
     "ja": {
@@ -286,6 +298,18 @@
           "gamberi-crema",
           "reservation"
         ]
+      },
+      "group-dining": {
+        "headings": [
+          "合井の少人数の集まり、6名までNaverですぐ予約できます",
+          "弘大のランチ会食におすすめの頼み方",
+          "少人数の集まりに홍대화덕피자を選ぶ理由"
+        ],
+        "related": [
+          "reservation",
+          "cheese-pizza",
+          "blue-ribbon-2027"
+        ]
       }
     },
     "zh-Hans": {
@@ -426,6 +450,18 @@
           "cheese-pizza",
           "gamberi-crema",
           "reservation"
+        ]
+      },
+      "group-dining": {
+        "headings": [
+          "合井小型聚会，6人以内可通过Naver直接预约",
+          "弘大午餐聚餐推荐的点餐方法",
+          "选择홍대화덕피자作为小型聚会地点的理由"
+        ],
+        "related": [
+          "reservation",
+          "cheese-pizza",
+          "blue-ribbon-2027"
         ]
       }
     }
