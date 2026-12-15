@@ -157,6 +157,20 @@
           "cheese-pizza",
           "blue-ribbon-2027"
         ]
+      },
+      "wine-corkage": {
+        "headings": [
+          "Corkage at Hongdae Hwaduk Pizza: how it works",
+          "Wine in Hapjeong at reasonable prices",
+          "Pizza and beer in Hongdae: draft and bottled beer",
+          "A cheese pizza to enjoy with wine",
+          "Also great for a date or anniversary dinner with wine"
+        ],
+        "related": [
+          "pizza-pasta-for-two",
+          "cheese-pizza",
+          "reservation"
+        ]
       }
     },
     "ja": {
@@ -310,6 +324,20 @@
           "cheese-pizza",
           "blue-ribbon-2027"
         ]
+      },
+      "wine-corkage": {
+        "headings": [
+          "홍대화덕피자の持ち込み（コルケージ）の利用方法",
+          "合井でワインを手頃な価格で",
+          "弘大でピザ＆ビール、生ビールと瓶ビール",
+          "ワインと一緒におすすめのチーズピザ",
+          "デートや記念日のワインディナーにも"
+        ],
+        "related": [
+          "pizza-pasta-for-two",
+          "cheese-pizza",
+          "reservation"
+        ]
       }
     },
     "zh-Hans": {
@@ -462,6 +490,20 @@
           "reservation",
           "cheese-pizza",
           "blue-ribbon-2027"
+        ]
+      },
+      "wine-corkage": {
+        "headings": [
+          "홍대화덕피자自带酒水（开瓶）的方式",
+          "合井葡萄酒，价格合理",
+          "弘大披萨配啤酒，生啤和瓶装啤酒",
+          "推荐搭配葡萄酒的芝士披萨",
+          "也适合约会、纪念日的葡萄酒晚餐"
+        ],
+        "related": [
+          "pizza-pasta-for-two",
+          "cheese-pizza",
+          "reservation"
         ]
       }
     }
