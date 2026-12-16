@@ -171,6 +171,18 @@
           "cheese-pizza",
           "reservation"
         ]
+      },
+      "takeout": {
+        "headings": [
+          "Takeout in Hongdae and Hapjeong: order by phone or through Naver",
+          "Quattro Stagioni, our takeout pizza pick in Hongdae",
+          "Getting here to pick up your order"
+        ],
+        "related": [
+          "directions",
+          "reservation",
+          "cheese-pizza"
+        ]
       }
     },
     "ja": {
@@ -338,6 +350,18 @@
           "cheese-pizza",
           "reservation"
         ]
+      },
+      "takeout": {
+        "headings": [
+          "弘大・合井のテイクアウトは、お電話かNaverでご注文ください",
+          "弘大のテイクアウトピザにおすすめのクアトロ・スタジオーネ",
+          "テイクアウトの受け取りに来られるときのアクセス"
+        ],
+        "related": [
+          "directions",
+          "reservation",
+          "cheese-pizza"
+        ]
       }
     },
     "zh-Hans": {
@@ -504,6 +528,18 @@
           "pizza-pasta-for-two",
           "cheese-pizza",
           "reservation"
+        ]
+      },
+      "takeout": {
+        "headings": [
+          "弘大·合井外带，请打电话或通过Naver下单",
+          "弘大外带披萨推荐Quattro Stagioni",
+          "来店取外带的路线"
+        ],
+        "related": [
+          "directions",
+          "reservation",
+          "cheese-pizza"
         ]
       }
     }
