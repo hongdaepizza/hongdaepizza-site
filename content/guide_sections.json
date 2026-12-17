@@ -183,6 +183,18 @@
           "reservation",
           "cheese-pizza"
         ]
+      },
+      "blind-date": {
+        "headings": [
+          "A blind date spot in Hongdae, Hapjeong and Sangsu, cosy and easy to talk in",
+          "For a blind date menu, choose two flavours together with a half-and-half pizza",
+          "Blind date bookings in Hongdae, Hapjeong and Sangsu: book on Naver for two or more"
+        ],
+        "related": [
+          "pizza-pasta-for-two",
+          "reservation",
+          "directions"
+        ]
       }
     },
     "ja": {
@@ -362,6 +374,18 @@
           "reservation",
           "cheese-pizza"
         ]
+      },
+      "blind-date": {
+        "headings": [
+          "弘大・合井・上水のソゲティンに、居心地がよく会話しやすいお店",
+          "ソゲティンのメニューはハーフ＆ハーフのピザで、2種類の味を一緒に選んで",
+          "弘大・合井・上水のソゲティンの予約は、Naverで2名から"
+        ],
+        "related": [
+          "pizza-pasta-for-two",
+          "reservation",
+          "directions"
+        ]
       }
     },
     "zh-Hans": {
@@ -540,6 +564,18 @@
           "directions",
           "reservation",
           "cheese-pizza"
+        ]
+      },
+      "blind-date": {
+        "headings": [
+          "弘大·合井·上水相亲地点，氛围温馨、方便聊天",
+          "相亲点餐推荐半半披萨，一起挑两种口味",
+          "弘大·合井·上水相亲预约，Naver 2人起可订"
+        ],
+        "related": [
+          "pizza-pasta-for-two",
+          "reservation",
+          "directions"
         ]
       }
     }
