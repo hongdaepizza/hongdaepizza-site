@@ -195,6 +195,18 @@
           "reservation",
           "directions"
         ]
+      },
+      "western-restaurant": {
+        "headings": [
+          "Western-style pizza in Hongdae, Hapjeong and Sangsu: on your first visit, try Quattro Stagioni",
+          "Western-style pasta in Hongdae, Hapjeong and Sangsu: Gamberi Crema and Gamberi e Rucola",
+          "Booking a Western restaurant in Hongdae, Hapjeong and Sangsu: book on Naver for 2 to 6 people"
+        ],
+        "related": [
+          "gamberi-crema",
+          "blue-ribbon-2027",
+          "directions"
+        ]
       }
     },
     "ja": {
@@ -386,6 +398,18 @@
           "reservation",
           "directions"
         ]
+      },
+      "western-restaurant": {
+        "headings": [
+          "弘大・合井・上水の洋食ピザ、初めてならクアトロ・スタジオーネ",
+          "弘大・合井・上水の洋食パスタ、ガンベリ・クレマとガンベリ・エ・ルッコラ",
+          "弘大・合井・上水の洋食の予約は、Naverで2名から6名まで"
+        ],
+        "related": [
+          "gamberi-crema",
+          "blue-ribbon-2027",
+          "directions"
+        ]
       }
     },
     "zh-Hans": {
@@ -575,6 +599,18 @@
         "related": [
           "pizza-pasta-for-two",
           "reservation",
+          "directions"
+        ]
+      },
+      "western-restaurant": {
+        "headings": [
+          "弘大·合井·上水西餐披萨，第一次来推荐Quattro Stagioni",
+          "弘大·合井·上水西餐意面，Gamberi Crema与Gamberi e Rucola",
+          "弘大·合井·上水西餐预约，Naver可订2至6人"
+        ],
+        "related": [
+          "gamberi-crema",
+          "blue-ribbon-2027",
           "directions"
         ]
       }

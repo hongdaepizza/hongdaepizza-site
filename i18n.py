@@ -7,7 +7,7 @@ NAVER='https://naver.me/xtgp91Fv'
 PRIVACY={'en':'Privacy notice','ja':'プライバシーについて','zh-Hans':'隐私说明'}
 LABELS={'ko':'한국어','en':'English','ja':'日本語','zh-Hans':'简体中文'}
 PREFIX={'ko':'','en':'/en','ja':'/ja','zh-Hans':'/zh'}
-PHOTOS={'christmas-date':'table.webp','cheese-pizza':'pizza.webp','gamberi-crema':'cream.webp','directions':'night.webp','reservation':'interior.webp','pizza-pasta-for-two':'drinks.webp','family-visit':'table.webp','vesuvio-oven':'oven-pizza.webp','blue-ribbon-2027':'night.webp','lunch-brunch':'pastatable.webp','solo-dining':'pizza.webp','group-dining':'quattro.webp','wine-corkage':'drinks.webp','takeout':'oven.webp','blind-date':'interior.webp'}
+PHOTOS={'christmas-date':'table.webp','cheese-pizza':'pizza.webp','gamberi-crema':'cream.webp','directions':'night.webp','reservation':'interior.webp','pizza-pasta-for-two':'drinks.webp','family-visit':'table.webp','vesuvio-oven':'oven-pizza.webp','blue-ribbon-2027':'night.webp','lunch-brunch':'pastatable.webp','solo-dining':'pizza.webp','group-dining':'quattro.webp','wine-corkage':'drinks.webp','takeout':'oven.webp','blind-date':'interior.webp','western-restaurant':'quattro.webp'}
 
 def url(lang,path='/'):
  return PREFIX[lang]+path
